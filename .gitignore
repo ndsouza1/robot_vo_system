@@ -1,0 +1,39 @@
+# -----------------------------
+# ROS 2 Workspace Ignore Rules
+# -----------------------------
+
+# Colcon build artifacts
+build/
+install/
+log/
+
+# Python cache
+**/__pycache__/
+*.pyc
+*.pyo
+
+# VSCode / IDE files
+.vscode/
+.idea/
+*.swp
+
+# ROS 2 launch logs / backup
+*.launch~
+*.xml~
+*.py~
+
+# Ignore crash dumps
+core
+*.core
+
+# Ignore generated messages/services (if any)
+**/msg/*.h
+**/srv/*.h
+**/action/*.h
+
+# Backup files
+*~
+*.bak
+
+# macOS metadata files (safe to include)
+.DS_Store
